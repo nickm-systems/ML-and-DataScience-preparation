@@ -1,4 +1,4 @@
-# ML-and-DataScience-preparation
+# ML-and-ad-preparation
 
 This repository has the goal to create a learning and preparation roadMap for Machine Learning Engineers and Data Scientists.
 
